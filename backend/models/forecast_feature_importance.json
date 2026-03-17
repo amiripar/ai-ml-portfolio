@@ -1,0 +1,70 @@
+[
+  {
+    "feature": "lag_7",
+    "importance": 0.6219075220415524
+  },
+  {
+    "feature": "lag_14",
+    "importance": 0.13398980476580255
+  },
+  {
+    "feature": "rolling_mean_30",
+    "importance": 0.11426564083807099
+  },
+  {
+    "feature": "promo",
+    "importance": 0.09864781565391346
+  },
+  {
+    "feature": "day_of_week",
+    "importance": 0.013397237971542318
+  },
+  {
+    "feature": "rolling_mean_7",
+    "importance": 0.009401006941344997
+  },
+  {
+    "feature": "week_of_year",
+    "importance": 0.0032863009382721035
+  },
+  {
+    "feature": "lag_1",
+    "importance": 0.0031991333617418325
+  },
+  {
+    "feature": "month",
+    "importance": 0.0012769150825078523
+  },
+  {
+    "feature": "is_weekend",
+    "importance": 0.0004648070792641335
+  },
+  {
+    "feature": "day_of_month",
+    "importance": 4.033924140730097e-05
+  },
+  {
+    "feature": "rolling_std_30",
+    "importance": 3.9129317741207075e-05
+  },
+  {
+    "feature": "price",
+    "importance": 2.4481047630419504e-05
+  },
+  {
+    "feature": "lag_30",
+    "importance": 2.1405790427483583e-05
+  },
+  {
+    "feature": "store_id",
+    "importance": 1.7538165753571598e-05
+  },
+  {
+    "feature": "item_id",
+    "importance": 1.591213629951814e-05
+  },
+  {
+    "feature": "year",
+    "importance": 5.009626727990246e-06
+  }
+]

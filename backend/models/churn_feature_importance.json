@@ -1,0 +1,98 @@
+[
+  {
+    "feature": "Contract",
+    "importance": 0.040170333569907714
+  },
+  {
+    "feature": "Senior Citizen",
+    "importance": 0.01689141234918381
+  },
+  {
+    "feature": "Tenure in Months",
+    "importance": 0.016323633782824663
+  },
+  {
+    "feature": "Dependents",
+    "importance": 0.014904187366926868
+  },
+  {
+    "feature": "is_month_to_month",
+    "importance": 0.01249112845990059
+  },
+  {
+    "feature": "Payment Method",
+    "importance": 0.009084457061745876
+  },
+  {
+    "feature": "Monthly Charge",
+    "importance": 0.007097232079488936
+  },
+  {
+    "feature": "service_count",
+    "importance": -0.0055358410220014195
+  },
+  {
+    "feature": "Unlimited Data",
+    "importance": -0.004684173172462769
+  },
+  {
+    "feature": "Premium Tech Support",
+    "importance": 0.004542228530872916
+  },
+  {
+    "feature": "Internet Service",
+    "importance": 0.003974449964513816
+  },
+  {
+    "feature": "tenure_group",
+    "importance": -0.0035486160397445233
+  },
+  {
+    "feature": "Device Protection Plan",
+    "importance": -0.0024130589070262996
+  },
+  {
+    "feature": "Gender",
+    "importance": 0.0018452803406671103
+  },
+  {
+    "feature": "Streaming Movies",
+    "importance": -0.0015613910574876044
+  },
+  {
+    "feature": "Online Security",
+    "importance": 0.00156139105748756
+  },
+  {
+    "feature": "Phone Service",
+    "importance": 0.0015613910574875378
+  },
+  {
+    "feature": "Paperless Billing",
+    "importance": 0.0015613910574875378
+  },
+  {
+    "feature": "Multiple Lines",
+    "importance": -0.001419446415897796
+  },
+  {
+    "feature": "Streaming TV",
+    "importance": -0.0009936124911284817
+  },
+  {
+    "feature": "Online Backup",
+    "importance": 0.000993612491128415
+  },
+  {
+    "feature": "Total Charges",
+    "importance": 0.00042583392476929215
+  },
+  {
+    "feature": "Married",
+    "importance": 0.00014194464158974186
+  },
+  {
+    "feature": "support_bundle",
+    "importance": -4.4408920985006264e-17
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "models": [
+    {
+      "slug": "churn",
+      "name": "Customer Churn Prediction",
+      "type": "classification"
+    },
+    {
+      "slug": "forecasting",
+      "name": "Inventory Demand Forecasting",
+      "type": "forecasting"
+    },
+    {
+      "slug": "risk",
+      "name": "Credit Risk Prediction",
+      "type": "classification"
+    }
+  ]
+}
